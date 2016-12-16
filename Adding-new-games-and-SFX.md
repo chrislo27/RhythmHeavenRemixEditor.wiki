@@ -1,8 +1,10 @@
 One of the biggest changes from RHRE0 to RHRE2 is that you don't need to actually edit code and recompile the editor to add a game. All of RHRE2's data is stored on json files. There are two json files you have to be worried about.
 
-**Note:** You **MUST** have a good understanding of how json works because a lot of terms will be used here.
+**Note:** You **MUST** have a good understanding of how json works.
 
 An excellent pull request that added Tongue Lashing is here: https://github.com/chrislo27/RhythmHeavenRemixEditor/pull/40
+
+To add a new game, you must __define__ it in `games.json`, and have an appropriate folder with `data.json` and `icon.png`.
 
 ***
 
