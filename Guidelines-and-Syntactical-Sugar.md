@@ -5,7 +5,7 @@ Append the two-letter language code at the end of it. (No, the codes are not to 
 ```
 English - En
 Japanese - Jp
-Spanish - Sp
+Spanish - Es
 Italian - It
 French - Fr
 Korean - Kr
