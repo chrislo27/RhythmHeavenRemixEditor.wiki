@@ -3,13 +3,14 @@ Separate languages into their own game.
 
 Append the two-letter language code at the end of it. (No, the codes are not to an ISO standard, and yes, Space Dance English was made before this standard existed.)
 ```
-English - En
-Japanese - Jp
-Spanish - Es
-Italian - It
-French - Fr
-Korean - Kr
-German - De
+Name     - ID ending - Icon code
+English  - En        - EN
+Japanese - Jp        - JP
+Spanish  - Es        - SP
+Italian  - It        - IT
+French   - Fr        - FR
+Korean   - Kr        - KR
+German   - De        - GE
 ```
 
 Game names should be `NAME (language name in English)`. Example: `Space Dance (English)` and `Space Dance (Japanese)`. **DO NOT** put them in the native language's name because the editor will probably not display it!
