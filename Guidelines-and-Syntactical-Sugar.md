@@ -3,7 +3,7 @@ Separate languages into their own game.
 
 Append the two-letter language code at the end of it. (No, the codes are not to an ISO standard.)
 
-Example ID: `fanClubJp`
+Example ID: `fanClubJa`
 ```
 Name     - ID ending - Icon code
 English  - En        - EN
