@@ -7,7 +7,7 @@ Example ID: `fanClubJp`
 ```
 Name     - ID ending - Icon code
 English  - En        - EN
-Japanese - Jp        - JP
+Japanese - Ja        - JP
 French   - Fr        - FR
 German   - De        - DE
 Italian  - It        - IT
