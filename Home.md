@@ -1,1 +1,1 @@
-Welcome to the RhythmHeavenRemixEditor wiki!
+Welcome to the Rhythm Heaven Remix Editor 2 wiki!
