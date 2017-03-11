@@ -1,0 +1,5 @@
+# Table of Contents
+* **Databasing**
+  * [[Adding new games and SFX]] 
+  * [[Guidelines and Syntactical Sugar]]
+* **[[Troubleshooting]]**
