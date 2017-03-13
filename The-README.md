@@ -5,7 +5,7 @@ https://github.com/chrislo27/RhythmHeavenRemixEditor2
 # Welcome to Rhythm Heaven Remix Editor 2!
 This is a remake of the original RHRE (referred to as RHRE0).
 
-**[Controls](#Controls)**
+**[Controls](#controls)**
 
 ## Starting the program
 You NEED Java 1.8 (referred to as Java 8).
