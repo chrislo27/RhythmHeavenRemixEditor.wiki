@@ -41,6 +41,7 @@ This software is licensed under the GNU GPL-3.0 license. See the LICENSE.txt inc
 
 ## Tips and Tricks
 There's a silence cue under Extra > Count-Ins. You can use it to lengthen your remix (the remix plays up to the last cue) to fit the music in.
+
 Inspections help you prevent glaring errors, like offbeat Lockstep cues when it's supposed to be onbeat.
 You can toggle it on and off with the Inspections button.
 
