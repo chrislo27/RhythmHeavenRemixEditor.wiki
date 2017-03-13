@@ -2,10 +2,12 @@ https://github.com/chrislo27/RhythmHeavenRemixEditor2
 
 (This is a Markdown version of the README in the download.)
 
-Welcome to Rhythm Heaven Remix Editor 2!
+# Welcome to Rhythm Heaven Remix Editor 2!
 This is a remake of the original RHRE (referred to as RHRE0).
 
-STARTING THE PROGRAM:
+**[Controls](#Controls)**
+
+## Starting the program
 You NEED Java 1.8 (referred to as Java 8).
 
 If you're on Windows, simply double click the run_windows.bat file.
@@ -17,32 +19,32 @@ On macOS or Linux, use the two shell files provided.
 Otherwise, use Terminal and type:
 java -jar RHRE.jar
 
-REPORTING AN ISSUE:
+## Reporting an issue
 When reporting an issue, make sure to include a log file (find it in the logs folder in the directory). If you do not fill out the issue form correctly, I will most likely reject it for being invalid. Just saying "it crashes" is no help at all, and I generally will be less than amused.
 https://github.com/chrislo27/RhythmHeavenRemixEditor2/issues
 
-USE IN YOUTUBE VIDEOS:
+## Use in YouTube videos
 Yes, you can use this in your YouTube videos, monetized or not.
 YOU SHOULD AT LEAST link the GitHub page at the top of this file in the description, though.
 
-SAVING AND LOADING:
+## Saving and loading
 You should generally save as a .brhre2 file (bundled file). This means that the music is included in the file so you don't have to reload it each time. If you only want the data file, save it as a .rhre2 file.
 
-CUSTOM SFX:
+## Custom SFX
 Custom SFX can be used easily. Boot the editor up to the editor screen at least once, and a folder named customSounds will be made. Follow the README_SFX.txt inside.
 
-RECORDING:
+## Recording your remixes
 To record your remixes, you should use a program like Audacity and record the Stereo Mix (on Windows) output, or use recording software like OBS.
 
-LICENSE:
+## Software license
 This software is licensed under the GNU GPL-3.0 license. See the LICENSE.txt included for more detailed, or go to https://choosealicense.com/licenses/gpl-3.0/.
 
-TIPS AND TRICKS:
+## Tips and Tricks
 There's a silence cue under Extra > Count-Ins. You can use it to lengthen your remix (the remix plays up to the last cue) to fit the music in.
 Inspections help you prevent glaring errors, like offbeat Lockstep cues when it's supposed to be onbeat.
 You can toggle it on and off with the Inspections button.
 
-CONTROLS:
+# Controls
 To drag cues, select the series you want (GBA, DS, FEVER, MEGAMIX, etc.),
 click on the game you want on,
 then scroll on the pattern list. Click and drag out of the pattern list and it will
@@ -50,6 +52,7 @@ spawn in the pattern you've chosen.
 
 To delete, drag to below the track area, or press DELETE or BACKSPACE.
 
+```
 Right click - change the start playback tracker
 Middle click OR Ctrl+Right click - change the music's start time tracker
 A/D or LEFT/RIGHT - move camera
@@ -66,13 +69,17 @@ DEL/BACKSPACE - Delete selection
 Scroll while selecting cues - change pitch
 F8 - Debug mode
 R while in debug mode and selecting cues - Export pattern to console
+```
 
-BPM tool:
+### BPM tool
+```
 Left click - add BPM marker
 Scroll - change BPM
 	Hold SHIFT - +/- 5
-	HOLD CTRL  - +/- 0.1
+	HOLD CTRL  - +/-0.1
+```
 
-Pattern split tool:
+### Pattern split tool
+```
 Left click pattern - split into separate cues
-
+```
