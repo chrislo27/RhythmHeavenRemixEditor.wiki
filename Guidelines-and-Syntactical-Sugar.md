@@ -18,13 +18,9 @@ Spanish  - Es        - SP
 Game names should be `NAME (language name in English)`. Example: `Space Dance (English)` and `Space Dance (Japanese)`. **DO NOT** put them in the native language's name because the editor will probably not display it!
 
 ## Platform guidelines
-Name your IDs and human-readable names according to the chart below. Example: `builtToScaleFever`, `Built to Scale (Fever)`
-```
-GBA - Tengoku
-DS  - DS
-Wii - Fever
-3DS - Megamix
-```
+Name your IDs and human-readable names according to the game's platform, **EXCEPT FOR** Wii, in which case use Fever.
+
+Example: `builtToScaleFever`, `Built to Scale (Fever)`
 
 ## Proof of Testing
 No, saying "it works perfectly" is not enough. Use a YouTube video to show it off. Generally OBS is a good recording software to use.
