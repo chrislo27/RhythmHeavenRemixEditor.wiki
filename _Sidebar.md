@@ -2,5 +2,5 @@
 * **[[The README]]**
 * **Databasing**
   * [[Adding new games and SFX]] 
-  * [[Guidelines and Syntactical Sugar]]
+  * [[Guidelines and Syntactical Requirements]]
 * **[[Troubleshooting]]**
