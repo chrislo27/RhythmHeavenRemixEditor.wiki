@@ -4,3 +4,4 @@
   * [[Adding new games and SFX]] 
   * [[Guidelines and Syntactical Requirements]]
 * **[[Troubleshooting]]**
+* **[[Scripting]]**
