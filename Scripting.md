@@ -56,7 +56,7 @@ All functions are member functions (you must invoke it through `remix:func`).
 |----------|----------|-------------|-------------|
 | `beatsToSeconds` | `beats: float` | `seconds: float` | Converts beats to seconds. |
 | `secondsToBeats` | `seconds: float` | `beats: float` | Converts seconds to beats. |
-| `addCue` | `id: string, beat: float, track: int, [duration: float]` | `index: int` | Adds a cue to the remix at the specified beat, track level, and optional duration. The ID determines if it is a pattern or not (patterns use underscores, every other ID uses a forward slash). Tracks are 1-based, and the origin is bottom-left. This will allow intersections. |
+| `addCue` | `id: string, beat: float, track: int, [duration: float]` | `index: int` | Adds a cue to the remix at the specified beat, track level, and optional duration. The ID determines if it is a pattern or not (patterns use underscores, every other ID uses a forward slash). Tracks are 1-based, and the origin is bottom-left. This will allow intersections. Duration may be less than 0 to indicate inheriting the default duration. Returns the index, or -1 if it failed (duration too short). |
 | `removeCue` | `index: int` | `successful: bool` | Removes a cue based on its index. Returns true if removed, false otherwise. |
 | `moveCue` | `index: int, newPos: float` | `successful: bool` | Moves a cue. Returns true if successful, false otherwise. |
 | `changeCueDuration` | `index: int, newDuration: float` | `successful: bool` | Changes a cue's duration. Returns true if successful, false otherwise. This can fail if the duration is too short (less than 0.125). |
