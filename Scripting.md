@@ -10,10 +10,27 @@ Here are some global variables provided in the context of each script.
 ### `remix`
 The Remix table. Contains access to the track, as well as adding/removing cues.
 
+| Field | Type | Description |
+| ------|------|-------------|
+| `cues` | `table<int, entity>` | Immutable table of all the cues. The key is the index (1-based), the value is an Entity. See more info on Entities below. |
+
+Example:
+```lua
+remix.cues[1] -- Returns the first (not necessarily positional first) cue in the remix
+```
+
 | Function | Return Type | Description |
 |----------|-------------|-------------|
-| `addCue(id: string, beat: double, track: int, [duration: double])` | `index: int` | Adds a cue to the remix at the specified beat, track level, and optional duration. The ID determines if it is a pattern or not (patterns use underscores, every other ID uses a forward slash). |
+| `addCue(id: string, beat: double, track: int, [duration: double])` | `index: int` | Adds a cue to the remix at the specified beat, track level, and optional duration. The ID determines if it is a pattern or not (patterns use underscores, every other ID uses a forward slash). Tracks are 1-based, and the origin is bottom-left. |
 | `removeCue(index: int)` | `successful: bool` | Removes a cue based on its index. Returns true if removed, false otherwise. |
+
+Example:
+```lua
+local index = remix.addCue('frogHop/one', 5.0, 3) -- Adds the Frog Hop "one" count-in cue at beat 5.0 on the third track
+
+local didRemove = remix.removeCue(index) -- Remove the cue, store the boolean result
+print('Removed? ' .. tostring(didRemove))
+```
 
 ----
 
