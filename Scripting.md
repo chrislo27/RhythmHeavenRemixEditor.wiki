@@ -80,16 +80,6 @@ These are a data object for Patterns. Do not confuse them with normal Cues.
 # Global Variables
 Here are some global variables provided in the context of each script.
 
-## `rhre2utils`
-Small utilities table.
-
-### Functions
-| Functions | Parameters | Return Type | Description |
-|-|-|-|-|
-| `extractGame` | `id: string` | `gameID: string` | Attempts to get the game ID out of a cue/pattern ID. Nil if failed. |
-
-----
-
 ## `registry`
 The Registry table. Contains access to the cues and patterns **in the registry**.
 
