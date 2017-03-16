@@ -45,6 +45,9 @@ There's a silence cue under Extra > Count-Ins. You can use it to lengthen your r
 Inspections help you prevent glaring errors, like offbeat Lockstep cues when it's supposed to be onbeat.
 You can toggle it on and off with the Inspections button.
 
+## Scripting Support
+As of `v2.9.0`, experimental scripting support has been added. [View info about it here.](https://github.com/chrislo27/RhythmHeavenRemixEditor2/wiki/Scripting)
+
 # Controls
 To drag cues, select the series you want (GBA, DS, FEVER, MEGAMIX, etc.),
 click on the game you want on,
