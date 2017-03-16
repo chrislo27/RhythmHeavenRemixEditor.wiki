@@ -28,17 +28,77 @@ The tempo change type is what represents a BPM change in the remix.
 | `seconds` | `float` | Seconds representation of the beat position. |
 | `tempo` | `float` | The **new** tempo to switch to. |
 
+### Game
+The game type is what represents a databased game in the registry with all its cues and patterns.
+
+| Field | Type | Description |
+| ------|------|-------------|
+| `id` | `string` | ID of the game. |
+| `name` | `string` | Human-readable name of the game. |
+| `cues` | `list<cue>` | Cue table of all the cues implemented for this game. |
+| `patterns` | `list<pattern>` | Pattern table of all the patterns implemented for this game. |
+| `series` | `string` | Gets the series for this game. May be OTHER, TENGOKU, DS, FEVER, MEGAMIX, SIDE, or CUSTOM. |
+
+### Cue
+The cue type holds basic information about a cue **in the database** (and not an Entity!).
+
+| Field | Type | Description |
+| ------|------|-------------|
+| `id` | `string` | ID of the cue. |
+| `name` | `string` | Human-readable name of the cue. |
+| `duration` | `float` | Beat duration. |
+| `deprecated` | `list<string>` | Returns a (possibly empty) list of deprecated IDs. |
+| `canAlterPitch` | `bool` | True if you can scroll to change the pitch. |
+| `canAlterDuration` | `bool` | True if you can stretch/shrink this cue. |
+| `introSound` | `string` | Returns the sound ID if this has an intro sound, nil otherwise. For example, Moai Doo-Wop's "ooo" SFX has an intro sound for the "d" sound at the start. |
+| `baseBpm` | `float` | Returns the base BPM this sound is supposed to be played at, 0.0 otherwise. This is used for Manzai Birds (speed up with BPM). |
+| `loops` | `bool` | True if this sound loops, false otherwise. |
+
+### Pattern
+The Pattern object holds information about a pattern **in the database**.
+
+| Field | Type | Description |
+|-|-|-|
+| `id` | `string` | ID of the pattern. |
+| `name` | `string` | Human-readable name of the pattern. |
+| `deprecated` | `list<string>` | Returns a (possibly empty) list of deprecated IDs. |
+| `canAlterDuration` | `bool` | True if you can stretch/shrink this pattern. |
+| `patternCues` | `list<pattern cue>` | List of pattern cues (see below). Note: these are not the same as normal Cue objects, as they have more metadata (positional, etc.). |
+
+### Pattern Cue
+These are a data object for Patterns. Do not confuse them with normal Cues.
+
+| Field | Type | Description |
+|-|-|-|
+| `id` | `string` | ID of the cue to use. |
+| `beat` | `float` | The relative beat position. |
+| `track` | `int` | The relative track position (starts at 1). |
+| `duration` | `float` | The duration of the cue. If less or equal to zero, it indicates inheritance. |
+| `semitone` | `int` | The semitone for the cue. Usually zero. |
+
+
 # Global Variables
 Here are some global variables provided in the context of each script.
 
 ----
 
+## `registry`
+The Registry table. Contains access to the cues and patterns **in the registry**.
+
+### Fields
+| Fields | Type | Description |
+|-|-|-|
+| `cues` | `table<string, cue>` | Map of all the cues (ID -> Cue object). |
+| `patterns` | `table<string, pattern>` | Map of all the patterns (ID -> Pattern object). |
+
+----
+
 ## `remix`
-The Remix table. Contains access to the track, as well as adding/removing cues.
+The Remix table. Contains access to the track, as well as adding/removing entities.
 
 ### Fields
 | Field | Type | Description |
-| ------|------|-------------|
+|-------|------|-------------|
 | `cues` | `table<int, entity>` | Immutable table of all the cues. The key is the index (1-based), the value is an Entity. See more info on Entities above. To modify, use the functions defined in `remix`. |
 | `playbackStart` | `beat: float` | Returns the playback start in beats. |
 | `musicStart` | `seconds: float` | Returns the music start in **seconds**. |
