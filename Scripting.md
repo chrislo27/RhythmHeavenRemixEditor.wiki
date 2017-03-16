@@ -25,6 +25,7 @@ The tempo change type is what represents a BPM change in the remix.
 | Field | Type | Description |
 | ------|------|-------------|
 | `beat` | `double` | Beat position of the entity. |
+| `seconds` | `double` | Seconds representation of the beat position. |
 | `tempo` | `double` | The **new** tempo to switch to. |
 
 # Global Variables
