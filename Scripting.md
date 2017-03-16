@@ -40,11 +40,11 @@ The Remix table. Contains access to the track, as well as adding/removing cues.
 | Field | Type | Description |
 | ------|------|-------------|
 | `cues` | `table<int, entity>` | Immutable table of all the cues. The key is the index (1-based), the value is an Entity. See more info on Entities above. To modify, use the functions defined in `remix`. |
-| `playbackStart` | `beat: double` | Returns the playback start in beats. |
-| `musicStart` | `seconds: double` | Returns the music start in **seconds**. |
+| `playbackStart` | `beat: float` | Returns the playback start in beats. |
+| `musicStart` | `seconds: float` | Returns the music start in **seconds**. |
 | `tempoChanges` | `table<int, tempo change>` | Immutable table of all the tempo changes. The key is the index (1-based), the value is a Tempo Change. To modify, use the functions defined in `remix`. |
-| `length` | `beatLength: double` | Gets the length of the remix in beats. |
-| `musicVolume` | `volume: double` | Gets the volume of the music as a percentage (0.0 to 1.0). |
+| `length` | `beatLength: float` | Gets the length of the remix in beats. |
+| `musicVolume` | `volume: float` | Gets the volume of the music as a percentage (0.0 to 1.0). |
 
 ----
 
@@ -54,16 +54,16 @@ All functions are member functions (you must invoke it through `remix:func`).
 
 | Function | Parameters | Return Type | Description |
 |----------|----------|-------------|-------------|
-| `beatsToSeconds` | `beats: double` | `seconds: double` | Converts beats to seconds. |
-| `secondsToBeats` | `seconds: double` | `beats: double` | Converts seconds to beats. |
-| `addCue` | `id: string, beat: double, track: int, [duration: double]` | `index: int` | Adds a cue to the remix at the specified beat, track level, and optional duration. The ID determines if it is a pattern or not (patterns use underscores, every other ID uses a forward slash). Tracks are 1-based, and the origin is bottom-left. This will allow intersections. |
+| `beatsToSeconds` | `beats: float` | `seconds: float` | Converts beats to seconds. |
+| `secondsToBeats` | `seconds: float` | `beats: float` | Converts seconds to beats. |
+| `addCue` | `id: string, beat: float, track: int, [duration: float]` | `index: int` | Adds a cue to the remix at the specified beat, track level, and optional duration. The ID determines if it is a pattern or not (patterns use underscores, every other ID uses a forward slash). Tracks are 1-based, and the origin is bottom-left. This will allow intersections. |
 | `removeCue` | `index: int` | `successful: bool` | Removes a cue based on its index. Returns true if removed, false otherwise. |
-| `moveCue` | `index: int, newPos: double` | `successful: bool` | Moves a cue. Returns true if successful, false otherwise. |
-| `changeCueDuration` | `index: int, newDuration: double` | `successful: bool` | Changes a cue's duration. Returns true if successful, false otherwise. This can fail if the duration is too short (less than 0.125). |
-| `changeCueSemitone` | `index: Int, newSemitone: double` | `successful: bool` | Change's a cue's semitone. Returns true if successful, false otherwise. This will fail if the limit has been reached, or if the cue cannot be changed. |
-| `changePlaybackStart` | `newPos: double` | `nil` | Changes the playback tracker head. |
-| `changeMusicStart` | `newPos: double` | `nil` | Changes the music tracker head. |
-| `changeMusicVolume` | `volume: double` | `nil` | Changes the music volume as a percentage (0.0 to 1.0). |
+| `moveCue` | `index: int, newPos: float` | `successful: bool` | Moves a cue. Returns true if successful, false otherwise. |
+| `changeCueDuration` | `index: int, newDuration: float` | `successful: bool` | Changes a cue's duration. Returns true if successful, false otherwise. This can fail if the duration is too short (less than 0.125). |
+| `changeCueSemitone` | `index: Int, newSemitone: float` | `successful: bool` | Change's a cue's semitone. Returns true if successful, false otherwise. This will fail if the limit has been reached, or if the cue cannot be changed. |
+| `changePlaybackStart` | `newPos: double` | `oldPlayback: float` | Changes the playback tracker head. |
+| `changeMusicStart` | `newPos: double` | `oldMusicStart: float` | Changes the music tracker head. |
+| `changeMusicVolume` | `volume: double` | `oldVolume: float` | Changes the music volume as a percentage (0.0 to 1.0). |
 | `changeMusic` | `absolutePath: string` | `successful: bool` | Changes the music, loading from an **absolute** path. Returns true if successful, false otherwise (errors printed to console). |
 
 ----
