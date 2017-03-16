@@ -24,9 +24,9 @@ The tempo change type is what represents a BPM change in the remix.
 
 | Field | Type | Description |
 | ------|------|-------------|
-| `beat` | `double` | Beat position of the entity. |
-| `seconds` | `double` | Seconds representation of the beat position. |
-| `tempo` | `double` | The **new** tempo to switch to. |
+| `beat` | `float` | Beat position of the entity. |
+| `seconds` | `float` | Seconds representation of the beat position. |
+| `tempo` | `float` | The **new** tempo to switch to. |
 
 # Global Variables
 Here are some global variables provided in the context of each script.
@@ -60,11 +60,14 @@ All functions are member functions (you must invoke it through `remix:func`).
 | `removeCue` | `index: int` | `successful: bool` | Removes a cue based on its index. Returns true if removed, false otherwise. |
 | `moveCue` | `index: int, newPos: float` | `successful: bool` | Moves a cue. Returns true if successful, false otherwise. |
 | `changeCueDuration` | `index: int, newDuration: float` | `successful: bool` | Changes a cue's duration. Returns true if successful, false otherwise. This can fail if the duration is too short (less than 0.125). |
-| `changeCueSemitone` | `index: Int, newSemitone: float` | `successful: bool` | Change's a cue's semitone. Returns true if successful, false otherwise. This will fail if the limit has been reached, or if the cue cannot be changed. |
+| `changeCueSemitone` | `index: Int, newSemitone: int` | `successful: bool` | Change's a cue's semitone. Returns true if successful, false otherwise. This will fail if the limit has been reached, or if the cue cannot be changed. |
 | `changePlaybackStart` | `newPos: double` | `oldPlayback: float` | Changes the playback tracker head. |
 | `changeMusicStart` | `newPos: double` | `oldMusicStart: float` | Changes the music tracker head. |
 | `changeMusicVolume` | `volume: double` | `oldVolume: float` | Changes the music volume as a percentage (0.0 to 1.0). |
 | `changeMusic` | `absolutePath: string` | `successful: bool` | Changes the music, loading from an **absolute** path. Returns true if successful, false otherwise (errors printed to console). |
+| `addTempoChange` | `beats: float, tempo: float` | `successful: bool` | Add a tempo change at the specified beat. Returns the new index, or -1 if it failed. Note that this is the only way to change a tempo change's tempo (remove and re-add).|
+| `removeTempoChange` | `beat: float` | `successful: bool` | Remove a tempo change by its beat position. |
+| `findTempoChange` | `beat: float` | `tempoChange: tempo change` | Find a tempo change by the beat it's on. Returns it if found, nil otherwise. |
 
 ----
 
