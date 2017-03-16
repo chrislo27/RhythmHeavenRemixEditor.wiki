@@ -98,7 +98,7 @@ The Remix table. Contains access to the track, as well as adding/removing entiti
 ### Fields
 | Field | Type | Description |
 |-------|------|-------------|
-| `entities` | `table<int, entity>` | Immutable table of all the cues. The key is the index (1-based), the value is an Entity. See more info on Entities above. To modify, use the functions defined in `remix`. |
+| `entities` | `list<entity>` | Immutable table of all the cues. The key is the index (1-based), the value is an Entity. See more info on Entities above. To modify, use the functions defined in `remix`. |
 | `playbackStart` | `beat: float` | Returns the playback start in beats. |
 | `musicStart` | `seconds: float` | Returns the music start in **seconds**. |
 | `tempoChanges` | `table<int, tempo change>` | Immutable table of all the tempo changes. The key is the index (1-based), the value is a Tempo Change. To modify, use the functions defined in `remix`. |
