@@ -2,6 +2,9 @@
 
 RHRE2 has **experimental** Lua scripting support, starting in `v2.9.0`. [Learn about Lua here](https://www.lua.org/), and [look at the style here](https://github.com/Olivine-Labs/lua-style-guide). (It should be noted that the style used here tends to lean towards Java's lowerCamelCase and using double-quotes for strings.)
 
+## A note on immutability
+You **must** use the add/remove/changeX methods for the objects provided. Changing their value directly **does not affect anything!**
+
 # Types
 
 ### Entity
@@ -16,6 +19,14 @@ The entity type is what represents a cue or pattern.
 | `isPattern` | `bool` | If the entity is a pattern. |
 | `semitone` | `int` | The adjusted pitch in semitones. May be negative. |
 
+### Tempo Change
+The tempo change type is what represents a BPM change in the remix.
+
+| Field | Type | Description |
+| ------|------|-------------|
+| `beat` | `double` | Beat position of the entity. |
+| `tempo` | `double` | The **new** tempo to switch to. |
+
 # Global Variables
 Here are some global variables provided in the context of each script.
 
@@ -26,20 +37,24 @@ The Remix table. Contains access to the track, as well as adding/removing cues.
 
 | Field | Type | Description |
 | ------|------|-------------|
-| `cues` | `table<int, entity>` | Immutable table of all the cues. The key is the index (1-based), the value is an Entity. See more info on Entities above. |
+| `cues` | `table<int, entity>` | Immutable table of all the cues. The key is the index (1-based), the value is an Entity. See more info on Entities above. To modify, use the functions defined in `remix`. |
+| `playbackStart` | `beat: double` | Returns the playback start in beats. |
+| `musicStart` | `seconds: double` | Returns the music start in **seconds**. |
+| `tempoChanges` | `table<int, tempo change>` | Immutable table of all the tempo changes. The key is the index (1-based), the value is a Tempo Change. To modify, use the functions defined in `remix`. |
+| `length` | `beatLength: double` | Gets the length of the remix in beats. |
 
 | Function | Parameters | Return Type | Description |
 |-|----------|-------------|-------------|
-| `addCue` | `id: string, beat: double, track: int, [duration: double]` | `index: int` | Adds a cue to the remix at the specified beat, track level, and optional duration. The ID determines if it is a pattern or not (patterns use underscores, every other ID uses a forward slash). Tracks are 1-based, and the origin is bottom-left. |
+| `beatsToSeconds` | `beats: double` | `seconds: double` | Converts beats to seconds. |
+| `secondsToBeats` | `seconds: double` | `beats: double` | Converts seconds to beats. |
+| `addCue` | `id: string, beat: double, track: int, [duration: double]` | `index: int` | Adds a cue to the remix at the specified beat, track level, and optional duration. The ID determines if it is a pattern or not (patterns use underscores, every other ID uses a forward slash). Tracks are 1-based, and the origin is bottom-left. This will allow intersections. |
 | `removeCue` | `index: int` | `successful: bool` | Removes a cue based on its index. Returns true if removed, false otherwise. |
-
-Example:
-```lua
-local index = remix.addCue("frogHop/one", 5.0, 3) -- Adds the Frog Hop "one" count-in cue at beat 5.0 on the third track
-
-local didRemove = remix.removeCue(index) -- Remove the cue, store the boolean result
-print("Removed? " .. tostring(didRemove))
-```
+| `moveCue` | `index: int, newPos: double` | `successful: bool` | Moves a cue. Returns true if successful, false otherwise. |
+| `changeCueDuration` | `index: int, newDuration: double` | `successful: bool` | Changes a cue's duration. Returns true if successful, false otherwise. This can fail if the duration is too short (less than 0.125). |
+| `changeCueSemitone` | `index: Int, newSemitone: double` | `successful: bool` | Change's a cue's semitone. Returns true if successful, false otherwise. This will fail if the limit has been reached, or if the cue cannot be changed. |
+| `changePlaybackStart` | `newPos: double` | `nil` | Changes the playback tracker head. |
+| `changeMusicStart` | `newPos: double` | `nil` | Changes the music tracker head. |
+| `changeMusic` | `absolutePath: string` | `successful: bool` | Changes the music, loading from an **absolute** path. Returns true if successful, false otherwise (errors printed to console). |
 
 ----
 
