@@ -80,8 +80,6 @@ These are a data object for Patterns. Do not confuse them with normal Cues.
 # Global Variables
 Here are some global variables provided in the context of each script.
 
-----
-
 ## `registry`
 The Registry table. Contains access to the cues and patterns **in the registry**.
 
