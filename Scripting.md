@@ -50,6 +50,8 @@ The Remix table. Contains access to the track, as well as adding/removing cues.
 
 ### Functions
 
+All functions are member functions (you must invoke it through `remix:func`).
+
 | Function | Parameters | Return Type | Description |
 |----------|----------|-------------|-------------|
 | `beatsToSeconds` | `beats: double` | `seconds: double` | Converts beats to seconds. |
