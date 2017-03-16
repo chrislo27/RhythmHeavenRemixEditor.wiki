@@ -86,6 +86,7 @@ The Registry table. Contains access to the cues and patterns **in the registry**
 ### Fields
 | Fields | Type | Description |
 |-|-|-|
+| `games` | `table<string, game>` | Map of all the games. |
 | `cues` | `table<string, cue>` | Map of all the cues (ID -> Cue object). |
 | `patterns` | `table<string, pattern>` | Map of all the patterns (ID -> Pattern object). |
 
