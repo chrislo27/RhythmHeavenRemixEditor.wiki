@@ -104,6 +104,7 @@ The Remix table. Contains access to the track, as well as adding/removing entiti
 | `tempoChanges` | `table<int, tempo change>` | Immutable table of all the tempo changes. The key is the index (1-based), the value is a Tempo Change. To modify, use the functions defined in `remix`. |
 | `length` | `beatLength: float` | Gets the length of the remix in beats. |
 | `musicVolume` | `volume: float` | Gets the volume of the music as a percentage (0.0 to 1.0). |
+| `entityCount` | `count: int` | Returns the number of entities in the remix (cues and patterns). |
 
 ### Functions
 
@@ -115,6 +116,7 @@ All functions are member functions (you must invoke it through `remix:func`).
 | `secondsToBeats` | `seconds: float` | `beats: float` | Converts seconds to beats. |
 | `addCue` | `id: string, beat: float, track: int, [duration: float]` | `index: int` | Adds a cue to the remix at the specified beat, track level, and optional duration. The ID determines if it is a pattern or not (patterns use underscores, every other ID uses a forward slash). Tracks are 1-based, and the origin is bottom-left. This will allow intersections. Duration may be less than 0 to indicate inheriting the default duration. Returns the index, or -1 if it failed (duration too short). |
 | `removeCue` | `index: int` | `successful: bool` | Removes a cue based on its index. Returns true if removed, false otherwise. |
+| `removeAllCues` | `nothing` | `removed: int` | Removes all cues from the remix. Returns the number of cues removed. |
 | `moveCue` | `index: int, newPos: float` | `successful: bool` | Moves a cue. Returns true if successful, false otherwise. |
 | `changeCueDuration` | `index: int, newDuration: float` | `successful: bool` | Changes a cue's duration. Returns true if successful, false otherwise. This can fail if the duration is too short (less than 0.125). |
 | `changeCueSemitone` | `index: Int, newSemitone: int` | `successful: bool` | Change's a cue's semitone. Returns true if successful, false otherwise. This will fail if the limit has been reached, or if the cue cannot be changed. |
