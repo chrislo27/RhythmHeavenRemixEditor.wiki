@@ -127,8 +127,3 @@ All functions are member functions (you must invoke it through `remix:func`).
 | `addTempoChange` | `beats: float, tempo: float` | `successful: bool` | Add a tempo change at the specified beat. Returns the new index, or -1 if it failed. Note that this is the only way to change a tempo change's tempo (remove and re-add).|
 | `removeTempoChange` | `beat: float` | `successful: bool` | Remove a tempo change by its beat position. |
 | `findTempoChange` | `beat: float` | `tempoChange: tempo change` | Find a tempo change by the beat it's on. Returns it if found, nil otherwise. |
-
-----
-
-
-
