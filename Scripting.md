@@ -105,7 +105,7 @@ The Remix table. Contains access to the track, as well as adding/removing entiti
 | `length` | `beatLength: float` | Gets the length of the remix in beats. |
 | `musicVolume` | `volume: float` | Gets the volume of the music as a percentage (0.0 to 1.0). |
 | `entityCount` | `count: int` | Returns the number of entities in the remix (cues and patterns). |
-| `gamesUsed` | `games: list<string>` | Returns a list of games used by ID. |
+| `gamesUsed` | `games: list<string>` | Returns an alphabetically sorted list of games used by ID. |
 
 ### Functions
 
