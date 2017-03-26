@@ -12,7 +12,7 @@ You NEED Java 1.8 (referred to as Java 8).
 
 If you're on Windows, simply double click the run_windows.bat file.
 Otherwise, run the jar file (double-click or right click > Run).
-The second bat file (loadAllSounds) forces the game to load all the sounds at the start, rather than when you need it. It will have a MUCH LONGER loading time, but it may stop stutters when you first drag sounds in.
+The second bat file (loadAllSounds/doNotLazyLoad) forces the game to load all the sounds at the start, rather than when you need it. It will have a MUCH LONGER loading time, but it may stop stutters when you first drag sounds in.
 
 On macOS or Linux, use the two shell files provided.
 
