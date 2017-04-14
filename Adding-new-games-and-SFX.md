@@ -58,7 +58,6 @@ Located in `assets/sounds/cues/<gameID>/`, this defines the game, the cues to lo
   // can be tengoku, ds, fever, megamix, side
   // if a game is present in Megamix and its original game, use the original game
   // this field is optional for non-canon games
-  "inMegamix": false, // if the game is present in Megamix
 
   "cues": [ // JSON array of cue objects
 
