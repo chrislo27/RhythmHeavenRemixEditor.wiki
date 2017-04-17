@@ -41,10 +41,10 @@ There are three key files that all newly databased games must have. Lacking any 
 Located in `assets/data/` ([click here for the folder](https://github.com/chrislo27/RhythmHeavenRemixEditor/tree/master/core/assets/data)), this defines all the other games that must be loaded.
 It is a **string array** with the IDs of all the other games, in alphabetical order.
 
-####`icon.png`
+#### `icon.png`
 A 32x32 PNG image for each game. Must be present. If this is already present, please respect the original (do not overwrite it).
 
-####`data.json`
+#### `data.json`
 Located in `assets/sounds/cues/<gameID>/`, this defines the game, the cues to load, and patterns. There is an example at `assets/sounds/cues/example/` ([click here for the folder](https://github.com/chrislo27/RhythmHeavenRemixEditor/tree/master/core/assets/sounds/cues/example)), and you should follow that format (without comments). All the comments in the example should be self-explanatory, but I'll go into more detail about the structure.
 
 ## `data.json` Structure
