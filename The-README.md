@@ -56,6 +56,8 @@ spawn in the pattern you've chosen.
 
 To delete, drag to below the track area, or press DELETE or BACKSPACE.
 
+If you can't scroll, W/S/UP/DOWN imitates scrolling.
+
 ```
 Right click - change the start playback tracker
 Middle click OR Ctrl+Right click - change the music's start time tracker
