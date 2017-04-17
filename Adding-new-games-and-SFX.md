@@ -37,7 +37,8 @@ Use `lowerCamelCase` in ID specific cases. Not `TitleCase` or any other weird va
 
 ## Three Key Files
 There are three key files that all newly databased games must have. Lacking any of this will result in a pull request rejection.
-####`games.json`
+
+#### `games.json`
 Located in `assets/data/` ([click here for the folder](https://github.com/chrislo27/RhythmHeavenRemixEditor/tree/master/core/assets/data)), this defines all the other games that must be loaded.
 It is a **string array** with the IDs of all the other games, in alphabetical order.
 
