@@ -51,6 +51,7 @@ The cue type holds basic information about a cue **in the database** (and not an
 | `introSound` | `string` | Returns the sound ID if this has an intro sound, nil otherwise. For example, Moai Doo-Wop's "ooo" SFX has an intro sound for the "d" sound at the start. |
 | `baseBpm` | `float` | Returns the base BPM this sound is supposed to be played at, 0.0 otherwise. This is used for Manzai Birds (speed up with BPM). |
 | `loops` | `bool` | True if this sound loops, false otherwise. |
+| `pan` | `float` | (v2.10.4+) The pan of the sound, -1.0 to 1.0. |
 
 ### Pattern
 The Pattern object holds information about a pattern **in the database**.
