@@ -72,7 +72,7 @@ HOME - Jump to beginning
 END - Jump to end
 DEL/BACKSPACE - Delete selection
 1, 2, 3, ... - Tool select
-Scroll while selecting cues - change pitch
+Scroll while selecting cues - Change pitch
 F8 - Debug mode
 R while in debug mode and selecting cues - Export pattern to console
 ```
