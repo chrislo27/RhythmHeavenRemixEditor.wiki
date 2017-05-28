@@ -18,7 +18,7 @@ Spanish  - Es        - SP
 Game names should be `NAME (language name in English)`. Example: `Space Dance (English)` and `Space Dance (Japanese)`. **DO NOT** put them in the native language's name because the editor will probably not display it!
 
 ## Platform guidelines
-Name your IDs and human-readable names according to the game's platform, **EXCEPT FOR** Wii, in which case use Fever.
+Name your IDs and human-readable names according to the game's platform, **EXCEPT FOR** Wii and 3DS, in which case use Fever and Megamix respectively.
 
 Example: `builtToScaleFever`, `Built to Scale (Fever)`
 
