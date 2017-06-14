@@ -1,7 +1,7 @@
 ## Language guidelines
 Separate languages into their own game.
 
-Append the two-letter language code at the end of it. (No, the codes are not to an ISO standard.)
+Append the two-letter language code at the end of it.
 
 Example ID: `fanClubJa`
 ```
@@ -20,7 +20,7 @@ Game names should be `NAME (language name in English)`. Example: `Space Dance (E
 ## Platform guidelines
 Name your IDs and human-readable names according to the game's platform, **EXCEPT FOR** 3DS, in which case use Megamix.
 
-Example: `builtToScaleFever`, `Built to Scale (Fever)`; `sneakySpiritsWii`, `Sneaky Spirits (Fever)`; `coinTossMegamix`, `Coin Toss (Megamix); `coinTossDS`, `Coin Toss (DS)`
+Example: `builtToScaleFever`, `Built to Scale (Fever)`; `sneakySpiritsWii`, `Sneaky Spirits (Fever)`; `coinTossMegamix`, `Coin Toss (Megamix)`; `coinTossDS`, `Coin Toss (DS)`
 
 ## Proof of Testing
 No, saying "it works perfectly" is not enough. Use a YouTube video to show it off. Generally OBS is a good recording software to use.
