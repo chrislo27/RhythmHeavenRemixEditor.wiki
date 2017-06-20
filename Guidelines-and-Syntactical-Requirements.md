@@ -7,12 +7,12 @@ Example ID: `fanClubJa`
 ```
 Name     - ID ending - Icon code
 English  - En        - EN
-Japanese - Ja        - JP
+Japanese - Ja        - JA
 French   - Fr        - FR
 German   - De        - DE
 Italian  - It        - IT
 Korean   - Ko        - KO
-Spanish  - Es        - SP
+Spanish  - Es        - ES
 ```
 
 Game names should be `NAME (language name in English)`. Example: `Space Dance (English)` and `Space Dance (Japanese)`. **DO NOT** put them in the native language's name because the editor will probably not display it!
