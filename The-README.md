@@ -3,7 +3,6 @@ https://github.com/chrislo27/RhythmHeavenRemixEditor2
 (This is a Markdown version of the README in the download.)
 
 # Welcome to Rhythm Heaven Remix Editor 2!
-This is a remake of the original RHRE (referred to as RHRE0).
 
 **[Controls](#controls)**
 
@@ -20,7 +19,9 @@ Otherwise, use Terminal and type:
 java -jar RHRE.jar
 
 ## Reporting an issue
-When reporting an issue, make sure to include a log file (find it in the logs folder in the directory). If you do not fill out the issue form correctly, I will most likely reject it for being invalid. Just saying "it crashes" is no help at all, and I generally will be less than amused.
+Before reporting an issue, make sure to visit the troubleshooting page.
+https://github.com/chrislo27/RhythmHeavenRemixEditor2/wiki/Troubleshooting
+When reporting an issue, make sure to include a log file (find it in the logs folder in the directory). If you do not fill out the issue form correctly, I will most likely reject it for being invalid. Just saying "it crashes" is no help at all.
 https://github.com/chrislo27/RhythmHeavenRemixEditor2/issues
 
 ## Use in YouTube videos
@@ -31,7 +32,7 @@ YOU SHOULD AT LEAST link the GitHub page at the top of this file in the descript
 You should generally save as a .brhre2 file (bundled file). This means that the music is included in the file so you don't have to reload it each time. If you only want the data file, save it as a .rhre2 file.
 
 ## Custom SFX
-Custom SFX can be used easily. Boot the editor up to the editor screen at least once, and a folder named customSounds will be made. Follow the README_SFX.txt inside.
+Custom SFX can be used easily. Boot the editor up to the editor screen at least once, and a folder named `customSounds` will be made. Follow the README_SFX.txt inside.
 
 ## Recording your remixes
 To record your remixes, you should use a program like Audacity and record the Stereo Mix (on Windows) output, or use recording software like OBS.
@@ -41,9 +42,6 @@ This software is licensed under the GNU GPL-3.0 license. See the LICENSE.txt inc
 
 ## Tips and Tricks
 There's a silence cue under Extra > Count-Ins. You can use it to lengthen your remix (the remix plays up to the last cue) to fit the music in.
-
-Inspections help you prevent glaring errors, like offbeat Lockstep cues when it's supposed to be onbeat.
-You can toggle it on and off with the Inspections button.
 
 ## Scripting Support
 As of `v2.9.0`, experimental scripting support has been added. [View info about it here.](https://github.com/chrislo27/RhythmHeavenRemixEditor2/wiki/Scripting)
@@ -75,6 +73,8 @@ DEL/BACKSPACE - Delete selection
 Scroll while selecting cues - Change pitch
 F8 - Debug mode
 R while in debug mode and selecting cues - Export pattern to console
+CONTROL+Z - Undo
+CONTROL+Y - Redo
 ```
 
 ### BPM tool
