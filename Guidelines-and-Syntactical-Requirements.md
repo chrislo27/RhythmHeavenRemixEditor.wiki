@@ -8,17 +8,22 @@ Example ID: `fanClubJa`
 Name     - ID ending - Icon code
 English  - En        - EN
 Japanese - Ja        - JA
+Spanish  - Es        - ES
+Korean   - Ko        - KO
 French   - Fr        - FR
 German   - De        - DE
 Italian  - It        - IT
-Korean   - Ko        - KO
-Spanish  - Es        - ES
 ```
 
-![English icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/airboarderEn/icon.png)
-![Japanese icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/airboarderJa/icon.png)
-![Spanish icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/airboarderEs/icon.png)
-![Korean icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/drummerDuelKo/icon.png)
+The language icon templates can be found in [this folder](https://github.com/chrislo27/RhythmHeavenRemixEditor2/tree/dev/core/assets/sounds/cues/example).
+
+![English icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/example/iconEn.png)
+![Japanese icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/example/iconJa.png)
+![Spanish icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/example/iconEs.png)
+![Korean icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/example/iconKo.png)
+![French icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/example/iconFr.png)
+![German icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/example/iconDe.png)
+![Italian icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/example/iconIt.png)
 
 Game names should be `NAME (language name in English)`. Example: `Space Dance (English)` and `Space Dance (Japanese)`. **DO NOT** put them in the native language's name because the editor will probably not display it!
 
