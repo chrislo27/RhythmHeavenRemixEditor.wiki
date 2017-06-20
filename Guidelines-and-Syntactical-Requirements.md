@@ -17,10 +17,8 @@ Spanish  - Es        - ES
 
 ![English icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/airboarderEn/icon.png)
 ![Japanese icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/airboarderJa/icon.png)
-![Spanish icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/airboarderEs/icon.png)![Korean icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/drummerDuelKo/icon.png)
-
-
-
+![Spanish icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/airboarderEs/icon.png)
+![Korean icon](https://raw.githubusercontent.com/chrislo27/RhythmHeavenRemixEditor2/dev/core/assets/sounds/cues/drummerDuelKo/icon.png)
 
 Game names should be `NAME (language name in English)`. Example: `Space Dance (English)` and `Space Dance (Japanese)`. **DO NOT** put them in the native language's name because the editor will probably not display it!
 
