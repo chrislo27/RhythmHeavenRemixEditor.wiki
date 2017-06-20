@@ -16,7 +16,7 @@ The second bat file (`loadAllSounds/doNotLazyLoad`) forces the game to load all 
 On macOS or Linux, use the two shell files provided.
 
 Otherwise, use Terminal and type:
-java -jar RHRE.jar
+`java -jar RHRE.jar`
 
 ## Reporting an issue
 Before reporting an issue, make sure to visit the troubleshooting page.
