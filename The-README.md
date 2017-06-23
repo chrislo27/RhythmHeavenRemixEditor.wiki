@@ -18,6 +18,9 @@ On macOS or Linux, use the two shell files provided.
 Otherwise, use Terminal and type:
 `java -jar RHRE.jar`
 
+## Updating the program
+Download the newest version from the GitHub releases, extract the zip, and copy (and overwrite) all files inside the folder into your main directory where you keep the program. This ensures you keep your custom sounds and palettes.
+
 ## Reporting an issue
 Before reporting an issue, make sure to visit the troubleshooting page.
 https://github.com/chrislo27/RhythmHeavenRemixEditor2/wiki/Troubleshooting
