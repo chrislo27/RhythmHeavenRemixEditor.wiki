@@ -28,8 +28,7 @@ When reporting an issue, make sure to include a log file (find it in the logs fo
 https://github.com/chrislo27/RhythmHeavenRemixEditor2/issues
 
 ## Use in YouTube videos
-Yes, you can use this in your YouTube videos, monetized or not.
-YOU SHOULD AT LEAST link the GitHub page at the top of this file in the description, though.
+Yes, you can use this in your YouTube videos, monetized or not. Please use the Presentation mode by pressing the "Present" button on the toolbar before recording (since `v2.16.0`).
 
 ## Saving and loading
 You should generally save as a .brhre2 file (bundled file). This means that the music is included in the file so you don't have to reload it each time. If you only want the data file, save it as a .rhre2 file.
