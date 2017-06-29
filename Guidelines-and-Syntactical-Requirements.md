@@ -1,3 +1,6 @@
+## Line separators
+Use CRLF. (`\r\n`) You should be using a competent text editor like Notepad++ that can render these correctly, anyway.
+
 ## Language guidelines
 Separate languages into their own game.
 
