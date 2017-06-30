@@ -65,7 +65,7 @@ A/D or LEFT/RIGHT - move camera
 	Hold CONTROL/SHIFT - faster
 Click and drag from pattern area - place cues
 Click and drag in track - Move cues
-	Hold ALT - copy
+Holding ALT while clicking and dragging on an existing selection - Copy selection
 SPACEBAR - Play/stop remix
 SHIFT+SPACEBAR - Play/pause remix
 HOME - Jump to beginning
