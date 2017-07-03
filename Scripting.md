@@ -36,6 +36,8 @@ The game type is what represents a databased game in the registry with all its c
 | `cues` | `list<cue>` | Cue table of all the cues implemented for this game. |
 | `patterns` | `list<pattern>` | Pattern table of all the patterns implemented for this game. |
 | `series` | `string` | Gets the series for this game. May be OTHER, TENGOKU, DS, FEVER, MEGAMIX, SIDE, or CUSTOM. |
+| `priority` | `int` | The ordering priority for the game list. Count-ins have a higher priority than normal games. Non-canon games have a lower priority. Since `v2.17.0`. |
+| `isRealGame` | `bool` | If the game is a real game or not. Count-ins are not real games. This is used to determine if the game should be displayed in the current game renderer (presentation mode). Since `v2.17.0`. |
 
 ### Cue
 The cue type holds basic information about a cue **in the database** (and not an Entity!).
