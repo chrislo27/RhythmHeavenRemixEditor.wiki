@@ -1,6 +1,9 @@
 ## Line separators
 Use CRLF. (`\r\n`) You should be using a competent text editor like Notepad++ that can render these correctly, anyway.
 
+## Encoding
+Use UTF-8. Don't use anything else (includes BOM).
+
 ## Language guidelines
 Separate languages into their own game.
 
@@ -35,6 +38,4 @@ Name your IDs and human-readable names according to the game's platform, **EXCEP
 
 Example: `builtToScaleFever`, `Built to Scale (Fever)`; `sneakySpiritsWii`, `Sneaky Spirits (Fever)`; `coinTossMegamix`, `Coin Toss (Megamix)`; `coinTossDS`, `Coin Toss (DS)`
 
-## Proof of Testing
-No, saying "it works perfectly" is not enough. Use a YouTube video to show it off. Generally OBS is a good recording software to use.
 
