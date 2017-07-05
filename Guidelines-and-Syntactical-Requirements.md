@@ -39,6 +39,6 @@ Name your IDs and human-readable names according to the game's platform, **EXCEP
 Example: `builtToScaleFever`, `Built to Scale (Fever)`; `sneakySpiritsWii`, `Sneaky Spirits (Fever)`; `coinTossMegamix`, `Coin Toss (Megamix)`; `coinTossDS`, `Coin Toss (DS)`
 
 ## Naming guidelines
-All names should be in English. Example: "kamone!" should still be "I suppose!" even in the Japanese version. The exception to this is all unlocalized games (ex: Rap Men, Rap Women, Manzai Birds, etc).
+All pattern and cue names should be in English. Example: "kamone!" should still be "I suppose!" even in the Japanese version. The exception to this is all unlocalized games (ex: Rap Men, Rap Women, Manzai Birds, etc).
 
-
+The **purpose** of the cue/pattern should be in English, but syllables do not have to be. Example: Glee Club (Korean) has "chadange" as its "together now", and the cue name should be "together now - cha" (etc) and the pattern name should be "together now!".
