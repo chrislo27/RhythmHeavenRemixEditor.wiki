@@ -39,6 +39,6 @@ Name your IDs and human-readable names according to the game's platform, **EXCEP
 Example: `builtToScaleFever`, `Built to Scale (Fever)`; `sneakySpiritsWii`, `Sneaky Spirits (Fever)`; `coinTossMegamix`, `Coin Toss (Megamix)`; `coinTossDS`, `Coin Toss (DS)`
 
 ## Naming guidelines
-All names should be in English. Example: "kamone!" should still be "I suppose!" even in the Japanese version. The exception to this is all Tengoku games (ex: Rap Men, Rap Women).
+All names should be in English. Example: "kamone!" should still be "I suppose!" even in the Japanese version. The exception to this is all unlocalized games (ex: Rap Men, Rap Women, Manzai Birds, etc).
 
 
