@@ -1,1 +1,1 @@
-Welcome to the Rhythm Heaven Remix Editor 2 wiki!
+# [Go here for the most up-to-date wiki on Read the Docs](http://rhre.readthedocs.io/en/latest/)
